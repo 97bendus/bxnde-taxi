@@ -1,17 +1,42 @@
 # Changelog
 
+## [2.1.0] - 2026-12-20
+
+### Added
+- Player tutorial in the taxi office and in the taxi menu (15 languages).
+
+### Files
+- `CHANGELOG.md`, `fxmanifest.lua`
+- `locales/*.json`
+- `web/*`
+
 ## [2.0.2] - 2026-12-20
 
 ### Fixed
 - Pages can no longer stay empty when you switch between them very fast.
 - Small windows without a logo do not show the same icon twice in the header.
 
+### Files
+- `CHANGELOG.md`, `fxmanifest.lua`
+- `web/*`
+
 ## [Unreleased]
 - New: the map name of the office and the garage can be set on the panel (empty = the default text).
+
+### Files
+- `client/modules/garage.lua`, `client/modules/office.lua`, `client/modules/state.lua`
+- `locales/*.json`
+- `server/modules/settings.lua`
+- `shared/defaults.lua`
+- `web/*`
 
 ## [2.0.1] - 2026-12-19
 - All 15 languages are now complete (before, 13 of them showed many texts in English).
 - Fixed: the integrations hint showed an old text in the other languages.
+
+### Files
+- `fxmanifest.lua`
+- `locales/*.json`
 
 ## [2.0.0] - 2026-12-19
 - New name: `bxnde-taxi`. The old tables are renamed at the first start, all data stays.
@@ -23,3 +48,17 @@
 - Fixed: the anticheat banned players when they returned a company taxi.
 - Fixed: two fast clicks could take out two company taxis.
 - The old webhook is moved to the new list.
+
+### Files
+- `client/custom.lua`
+- `client/modules/*`
+- `fxmanifest.lua`
+- `locales/*.json`
+- `server/custom.lua`
+- `server/discord.lua` (new)
+- `server/modules/*` (`webhooks.lua` removed, `logs.lua` new)
+- `server/permissions.lua` (new)
+- `server/security.lua` (new)
+- `shared/defaults.lua`, `shared/utils.lua`
+- `types/taxi.lua`
+- `web/*`
