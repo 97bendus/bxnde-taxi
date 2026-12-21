@@ -1,5 +1,18 @@
 # Changelog
 
+## [2.1.1] - 2026-12-21
+
+### Changed
+- When an NPC fare is above the limit of the settings, the driver gets a message with the meter and the paid amount.
+- Smoother click animation: it always plays to the end, also when the window or the page changes, and pressed buttons come back softly.
+
+### Files
+- `CHANGELOG.md`, `fxmanifest.lua`
+- `client/modules/npc.lua`
+- `locales/*.json`
+- `server/modules/npc.lua`
+- `web/*`
+
 ## [2.1.0] - 2026-12-20
 
 ### Added
